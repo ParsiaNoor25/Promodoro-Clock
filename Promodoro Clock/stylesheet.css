@@ -1,0 +1,109 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-weight: bold;
+}
+body
+{
+    background-image: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(89,129,158,0.9669117647058824) 0%, rgba(162,128,210,0.8632703081232493) 0%);
+}
+.timer
+{
+    border: 1px solid black;
+    border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  margin-top: 17%;
+  width: 576px;
+  height: 200px;
+  margin-left: 30%;
+  
+  background-image: radial-gradient(circle, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+}
+button{
+    padding:10px;
+    
+}
+.btn{
+    margin-left: 76px;
+  border-radius: 10px;
+  height: 49px;
+  width: 100px;
+}
+.focusbtn{
+    background-color: rgb(5, 5, 40);
+  color: white;
+  padding-left: 10px;
+  padding-right: 11px;
+  
+}
+.shrtbtn
+{
+    background-color: chocolate;
+    color: black;
+    
+}
+.lngbtn{
+    background-color: cadetblue;
+    color:white;
+}
+.part-1{
+    margin-top: 20px;
+    margin-bottom: 15px;
+    display: flex;
+}
+.part-2
+{
+    margin-top: 20px;
+    margin-bottom: 15px;
+    display: flex;
+}
+.showstr
+{
+    position: absolute;
+  height: 38px;
+  width: 92px;
+  margin-left: 10px;
+  left: -504%;
+  background-color: red;
+  border-radius: 10px;
+}
+#pausebtn
+{
+    position: relative;
+    left: -139px;
+    width: 66px;
+    background-color: #b367b3;
+    border-radius: 10px;
+}
+#resetbtn
+{
+    position: relative;
+  left: 18px;
+  width: 64px;
+  background-color: #b37567;
+  border-radius: 10px;
+  top: -36px;
+  padding-left: 10px;
+}
+
+#show
+{
+    padding-top: 15px;
+  padding-bottom: 33px;
+  position: absolute;
+  left: 45%;
+  font-size: 42px;
+  top: 45%;
+}
+.footerpart
+{
+    position: relative;
+  top: 60%;
+  right: 180%;
+  margin-top: 21px;
+  
+
+}
